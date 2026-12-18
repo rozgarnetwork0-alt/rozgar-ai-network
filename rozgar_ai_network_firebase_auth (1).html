@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROZGAR AI NETWORK</title>
+<style>
+:root{--blue:#123b70;--blue2:#1e5aa0;--gold:#d9a928;--ink:#17243a;--muted:#64748b;--bg:#f4f7fb}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:#fff;border-bottom:1px solid #e6ebf2;position:sticky;top:0;z-index:5}
+.nav{max-width:1100px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:800;color:var(--blue);letter-spacing:.5px;font-size:18px}.brand span{color:var(--gold)}
+nav a{color:var(--blue);text-decoration:none;font-weight:700;margin-left:18px;font-size:14px}
+.hero{background:linear-gradient(125deg,#103666,#1d5a9d);color:white;padding:64px 20px}
+.hero-inner{max-width:1100px;margin:auto}.eyebrow{color:#f4d477;font-weight:700;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.1;margin:12px 0}.hero p{max-width:620px;color:#e5edf8;font-size:17px}
+.cta{display:inline-block;background:var(--gold);color:#17243a;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:800;margin-top:14px}
+.wrap{max-width:1100px;margin:0 auto;padding:42px 20px}.section-title{text-align:center;margin-bottom:25px}.section-title h2{color:var(--blue);margin:0 0 7px;font-size:28px}.section-title p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e6ebf2;border-radius:14px;padding:22px;box-shadow:0 5px 18px #16365b0a}
+.card h3{color:var(--blue);margin:5px 0}.symbol{font-size:27px}
+.auth-area{background:#eaf0f8;padding:42px 20px}.auth-shell{max-width:1000px;margin:auto}.auth-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.auth-card{background:white;border:1px solid #e1e8f1;border-radius:14px;padding:24px;box-shadow:0 8px 25px #16365b0d}
+.auth-card h3{color:var(--blue);margin:0 0 5px;font-size:22px}.sub{color:var(--muted);font-size:14px;margin:0 0 18px}
+label{display:block;font-weight:700;font-size:13px;margin:12px 0 5px}
+input,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font-size:15px;background:white}
+input:focus,select:focus{outline:2px solid #a9c7ee;border-color:var(--blue2)}
+button{width:100%;padding:13px;border:0;border-radius:8px;background:var(--blue);color:white;font-weight:800;font-size:15px;margin-top:17px;cursor:pointer}
+button:hover{background:var(--blue2)}button:disabled{opacity:.6;cursor:wait}
+.notice{font-size:12px;color:var(--muted);margin-top:16px;background:#f8fafc;padding:12px;border-radius:8px}
+.message{font-size:13px;margin-top:12px;min-height:18px;color:#a16207;overflow-wrap:anywhere}
+.message.success{color:#167044}.message.error{color:#b42318}
+.account-status{display:none;background:#eef8f2;border:1px solid #b9e3c9;border-radius:10px;padding:14px;margin:0 0 18px;color:#155b36}
+footer{background:#102f55;color:#dbe6f4;text-align:center;padding:24px 15px;font-size:13px}
+@media(max-width:700px){.auth-grid{grid-template-columns:1fr}.hero{padding:48px 20px}nav a{margin-left:9px;font-size:12px}.brand{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<div class="brand">ROZGAR <span>AI</span> NETWORK</div>
+<nav><a href="#opportunities">Opportunities</a><a href="#how">How It Works</a><a href="#account">Sign Up / Login</a></nav>
+</div></header>
+<section class="hero"><div class="hero-inner">
+<div class="eyebrow">YOUR FUTURE STARTS HERE</div>
+<h1>Find Work. Build Business.<br>Grow Together.</h1>
+<p>Explore jobs, business opportunities, skills and services in one connected digital network.</p>
+<a class="cta" href="#account">Get Started</a>
+</div></section>
+<section class="wrap" id="opportunities">
+<div class="section-title"><h2>Explore Opportunities</h2><p>Discover new ways to work, learn and grow.</p></div>
+<div class="cards">
+<div class="card"><div class="symbol">💼</div><h3>Job Center</h3><p>Find opportunities and connect with employers.</p></div>
+<div class="card"><div class="symbol">🏢</div><h3>Business Center</h3><p>Discover business listings and growth opportunities.</p></div>
+<div class="card"><div class="symbol">🎓</div><h3>Skills Center</h3><p>Build useful skills for your next step.</p></div>
+<div class="card"><div class="symbol">🤝</div><h3>Service Center</h3><p>Offer services and connect with customers.</p></div>
+</div></section>
+<section class="wrap" id="how">
+<div class="section-title"><h2>How It Works</h2><p>A simple path to new opportunities.</p></div>
+<div class="cards">
+<div class="card"><h3>1. Create Your Account</h3><p>Register with your name and email address.</p></div>
+<div class="card"><h3>2. Choose Your Purpose</h3><p>Tell us whether you want work, talent, services or business opportunities.</p></div>
+<div class="card"><h3>3. Connect & Grow</h3><p>Explore relevant opportunities as the platform develops.</p></div>
+</div></section>
+<section class="auth-area" id="account"><div class="auth-shell">
+<div class="section-title"><h2>Create an Account or Sign In</h2><p>Join the ROZGAR AI NETWORK community.</p></div>
+<div class="account-status" id="accountStatus" aria-live="polite"></div>
+<div class="auth-grid">
+<form class="auth-card" id="signupForm">
+<h3>Create Account</h3><p class="sub">Register to get started.</p>
+<label for="fullName">Full Name</label><input id="fullName" type="text" placeholder="Enter your full name" autocomplete="name" required>
+<label for="signupEmail">Email Address</label><input id="signupEmail" type="email" placeholder="Enter your email" autocomplete="email" required>
+<label for="purpose">I want to</label><select id="purpose" required><option value="">Choose your purpose</option><option>Find a job</option><option>Hire talent</option><option>Offer services</option><option>Explore business opportunities</option></select>
+<label for="signupPassword">Password</label><input id="signupPassword" type="password" minlength="8" autocomplete="new-password" placeholder="Create a password (8+ characters)" required>
+<label for="confirmPassword">Confirm Password</label><input id="confirmPassword" type="password" minlength="8" autocomplete="new-password" placeholder="Enter your password again" required>
+<button id="signupButton" type="submit">Create Account</button><div class="message" id="signupMessage" aria-live="polite"></div>
+</form>
+<form class="auth-card" id="loginForm">
+<h3>Welcome Back</h3><p class="sub">Sign in to your account.</p>
+<label for="loginEmail">Email Address</label><input id="loginEmail" type="email" placeholder="Enter your email" autocomplete="email" required>
+<label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+<button id="loginButton" type="submit">Login</button><div class="message" id="loginMessage" aria-live="polite"></div>
+<button id="logoutButton" type="button" style="display:none;background:#64748b">Sign Out</button>
+<div class="notice">Firebase Email/Password Authentication is connected in this page. For account creation and login to work, publish the page on an authorized website domain (HTTPS) or test it on localhost. Do not share your password or one-time codes.</div>
+</form>
+</div></div></section>
+<footer>© 2026 ROZGAR AI NETWORK · Find Work. Build Business. Grow Together.</footer>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, updateProfile, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDyD4D_Oce56O0zi7ajf3UzcJbcwx2khdw",
+  authDomain: "rozgar-ai-network.firebaseapp.com",
+  projectId: "rozgar-ai-network",
+  storageBucket: "rozgar-ai-network.firebasestorage.app",
+  messagingSenderId: "913897153625",
+  appId: "1:913897153625:web:6fa951b10c749cf6fe7d48",
+  measurementId: "G-QMGB3V3SVF"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const signupMessage = document.getElementById("signupMessage");
+const loginMessage = document.getElementById("loginMessage");
+const setMessage = (el, message, kind="") => { el.textContent = message; el.className = "message " + kind; };
+const friendlyError = (error) => {
+  const code = error?.code || "";
+  const messages = {
+    "auth/email-already-in-use":"This email already has an account. Please sign in.",
+    "auth/invalid-email":"Please enter a valid email address.",
+    "auth/weak-password":"Please choose a stronger password (at least 6 characters).",
+    "auth/invalid-credential":"Email or password is incorrect. Please try again.",
+    "auth/user-disabled":"This account has been disabled.",
+    "auth/too-many-requests":"Too many attempts. Please wait and try again.",
+    "auth/network-request-failed":"Network problem. Check your internet connection and try again.",
+    "auth/operation-not-allowed":"Email/Password sign-in is not enabled in Firebase Console yet."
+  };
+  return messages[code] || "Something went wrong. Please try again. (" + (code || "unknown error") + ")";
+};
+
+document.getElementById("signupForm").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const name = document.getElementById("fullName").value.trim();
+  const email = document.getElementById("signupEmail").value.trim();
+  const purpose = document.getElementById("purpose").value;
+  const password = document.getElementById("signupPassword").value;
+  const confirm = document.getElementById("confirmPassword").value;
+  const button = document.getElementById("signupButton");
+  if (password.length < 8) return setMessage(signupMessage, "Please use at least 8 characters for your password.", "error");
+  if (password !== confirm) return setMessage(signupMessage, "Passwords do not match. Please check again.", "error");
+  button.disabled = true; button.textContent = "Creating account...";
+  setMessage(signupMessage, "Connecting securely to Firebase...");
+  try {
+    const credential = await createUserWithEmailAndPassword(auth, email, password);
+    await updateProfile(credential.user, { displayName: name });
+    setMessage(signupMessage, "Your account has been created successfully!", "success");
+    document.getElementById("signupForm").reset();
+    document.getElementById("accountStatus").textContent = "Signed in as " + (credential.user.email || "") + " · Purpose: " + purpose;
+  } catch (error) {
+    setMessage(signupMessage, friendlyError(error), "error");
+  } finally {
+    button.disabled = false; button.textContent = "Create Account";
+  }
+});
+
+document.getElementById("loginForm").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const email = document.getElementById("loginEmail").value.trim();
+  const password = document.getElementById("loginPassword").value;
+  const button = document.getElementById("loginButton");
+  button.disabled = true; button.textContent = "Signing in...";
+  setMessage(loginMessage, "Connecting securely to Firebase...");
+  try {
+    const credential = await signInWithEmailAndPassword(auth, email, password);
+    setMessage(loginMessage, "Login successful. Welcome back!", "success");
+    document.getElementById("loginForm").reset();
+    document.getElementById("accountStatus").textContent = "Signed in as " + (credential.user.email || "");
+  } catch (error) {
+    setMessage(loginMessage, friendlyError(error), "error");
+  } finally {
+    button.disabled = false; button.textContent = "Login";
+  }
+});
+
+document.getElementById("logoutButton").addEventListener("click", async () => {
+  try { await signOut(auth); setMessage(loginMessage, "You have signed out.", "success"); }
+  catch (error) { setMessage(loginMessage, friendlyError(error), "error"); }
+});
+
+onAuthStateChanged(auth, (user) => {
+  const status = document.getElementById("accountStatus");
+  const logout = document.getElementById("logoutButton");
+  if (user) {
+    status.style.display = "block";
+    status.textContent = "Signed in as " + (user.email || "");
+    logout.style.display = "block";
+  } else {
+    status.style.display = "none";
+    logout.style.display = "none";
+  }
+});
+</script>
+</body></html>
